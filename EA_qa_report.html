@@ -1,0 +1,62 @@
+
+        <html>
+        <head>
+            <title>EA Water Quality QA Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                h1 { color: #2c3e50; }
+                h2 { color: #34495e; border-bottom: 2px solid #3498db; padding-bottom: 5px; }
+                table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #3498db; color: white; }
+                tr:nth-child(even) { background-color: #f2f2f2; }
+                .warning { background-color: #ffeb3b; }
+                .error { background-color: #f44336; color: white; }
+            </style>
+        </head>
+        <body>
+            <h1>EA Water Quality Data - QA Report</h1>
+            <p>Generated: 2025-10-20 00:52:39</p>
+            
+            <h2>Dataset Overview</h2>
+            <table>
+                <tr><th>Metric</th><th>Value</th></tr>
+                <tr><td>Total Rows</td><td>9,344,348</td></tr>
+                <tr><td>Unique Sampling Points</td><td>24,480</td></tr>
+                <tr><td>Unique Tests</td><td>71</td></tr>
+                <tr><td>Unique Water Types</td><td>23</td></tr>
+                <tr><td>Date Range</td><td>2000-01-04 00:01:00 to 2025-10-13 17:06:00</td></tr>
+                <tr><td>Years Covered</td><td>2000 - 2025</td></tr>
+            </table>
+            
+            <h2>Data Quality Checks</h2>
+            <table>
+                <tr><th>Check</th><th>Result</th><th>Status</th></tr>
+                <tr><td>Duplicate Key Rows</td><td>0</td><td>✓ PASS</td></tr>
+                <tr><td>NaN Results</td><td>0</td><td>✓ PASS</td></tr>
+                <tr><td>NaN Dates</td><td>0</td><td>✓ PASS</td></tr>
+        
+                <tr><td>Flagged Outliers</td><td>2,622 (0.03%)</td><td>✓ OK</td></tr>
+            
+            </table>
+            
+            <h2>Top 10 Water Types by Volume</h2>
+            <table>
+                <tr><th>Type</th><th>Rows</th><th>Percentage</th></tr>
+        <tr><td>FINAL SEWAGE EFFLUENT</td><td>4,974,309</td><td>53.2%</td></tr><tr><td>ANY TRADE EFFLUENT</td><td>980,446</td><td>10.5%</td></tr><tr><td>ESTUARINE WATER</td><td>902,247</td><td>9.7%</td></tr><tr><td>GROUNDWATER - PURGED/PUMPED/REFILLED</td><td>732,379</td><td>7.8%</td></tr><tr><td>SEA WATER</td><td>552,700</td><td>5.9%</td></tr><tr><td>CANAL WATER</td><td>449,492</td><td>4.8%</td></tr><tr><td>MINEWATER</td><td>153,491</td><td>1.6%</td></tr><tr><td>CRUDE SEWAGE</td><td>139,998</td><td>1.5%</td></tr><tr><td>SURFACE DRAINAGE</td><td>132,583</td><td>1.4%</td></tr><tr><td>ANY SEWAGE</td><td>105,084</td><td>1.1%</td></tr>
+            </table>
+            
+            <h2>Top 10 Tests by Volume</h2>
+            <table>
+                <tr><th>Test</th><th>Rows</th><th>Percentage</th></tr>
+        <tr><td>Solids, Suspended at 105 C</td><td>1,484,297</td><td>15.9%</td></tr><tr><td>Ammoniacal Nitrogen as N</td><td>1,273,338</td><td>13.6%</td></tr><tr><td>Temperature of Water</td><td>865,544</td><td>9.3%</td></tr><tr><td>pH</td><td>794,409</td><td>8.5%</td></tr><tr><td>Orthophosphate, reactive as P</td><td>519,506</td><td>5.6%</td></tr><tr><td>Chloride</td><td>486,062</td><td>5.2%</td></tr><tr><td>Nitrite as N</td><td>305,537</td><td>3.3%</td></tr><tr><td>Nitrate as N</td><td>287,241</td><td>3.1%</td></tr><tr><td>Salinity : In Situ</td><td>274,762</td><td>2.9%</td></tr><tr><td>Iron</td><td>256,767</td><td>2.7%</td></tr>
+            </table>
+            
+            <h2>Unit Consistency</h2>
+            <table>
+                <tr><th>Test</th><th>Units Used</th><th>Status</th></tr>
+        <tr><td colspan='3'>✓ All tests have consistent units</td></tr>
+            </table>
+        </body>
+        </html>
+        
